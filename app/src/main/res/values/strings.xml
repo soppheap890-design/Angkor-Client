@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Angkor Client</string>
+    <string name="brand_wordmark">ANGKOR CLIENT</string>
+    <string name="brand_powered_by">POWERED BY PHEAP_KHMER</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_versions">Versions</string>
+    <string name="nav_mods">Mods</string>
+    <string name="nav_accounts">Accounts</string>
+    <string name="nav_settings">Settings</string>
+    <string name="play_action">PLAY</string>
+    <string name="prepare_action">DOWNLOAD &amp; PREPARE</string>
+    <string name="launching_action">PREPARING…</string>
+    <string name="cd_app_logo">Angkor Client logo</string>
+    <string name="cd_hero_banner">Angkor voxel temple hero artwork</string>
+    <string name="cd_mods_banner">Mods portal artwork</string>
+    <string name="cd_account_avatar">Player account avatar</string>
+    <string name="cd_download_manager">Download manager</string>
+    <string name="cd_quick_settings">Quick settings</string>
+    <string name="cd_refresh">Refresh data</string>
+    <string name="cd_delete">Delete item</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_open_link">Open external link</string>
+    <string name="cd_copy">Copy to clipboard</string>
+</resources>

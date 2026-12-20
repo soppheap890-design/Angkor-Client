@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="angkor_bg_primary">#050812</color>
+    <color name="angkor_bg_secondary">#0A1426</color>
+    <color name="angkor_primary_blue">#087BFF</color>
+    <color name="angkor_neon_blue">#00BFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

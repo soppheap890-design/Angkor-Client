@@ -1,0 +1,6 @@
+{
+  "name": "Angkor Client",
+  "description": "Premium Android Minecraft Java Edition launcher featuring official Mojang version management, Modrinth mod browser, Microsoft OAuth device login, Java runtime compatibility checks, touch control customization, and live device telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
